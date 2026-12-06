@@ -1,8 +1,4 @@
 <div align="center">
-  <a href="https://github.com/AoIA-Amoeba/Event-Horizon">
-    <img src="https://raw.githubusercontent.com/AoIA-Amoeba/Event-Horizon/main/assets/screenshots/at-rest.png" alt="Event Horizon desktop: an Arch Linux and Hyprland setup with a Quickshell island" width="100%">
-  </a>
-
   <h1>Tejveer Jadhav</h1>
   <p><strong>Learning by making.</strong> I build websites, browser tools, and a Linux desktop I can call my own.</p>
   <p>
