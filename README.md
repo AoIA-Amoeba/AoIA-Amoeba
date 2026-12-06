@@ -4,29 +4,37 @@
   </a>
 
   <h1>Tejveer Jadhav</h1>
-  <p><strong>I make Linux desktops feel considered, not just configured.</strong></p>
+  <p><strong>Learning by making.</strong> I build websites, browser tools, and a Linux desktop I can call my own.</p>
   <p>
-    <a href="https://github.com/AoIA-Amoeba/Event-Horizon">Event Horizon</a>
+    <a href="https://tejveer-portfoilo.vercel.app">Portfolio</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/AoIA-Amoeba/Event-Horizon-Lite">Lite edition</a>
+    <a href="https://github.com/AoIA-Amoeba/Event-Horizon">Event Horizon</a>
   </p>
 </div>
 
 ---
 
-I build around **Arch Linux and Hyprland**, with a focus on desktops that are
-useful, cohesive, and a little bit personal.
+Here are the websites, desktop projects, and experiments I keep coming back to.
 
-### What I'm building
+### On the web
 
-**[Event Horizon](https://github.com/AoIA-Amoeba/Event-Horizon)** is my full
-Hyprland setup: a custom Waybar and an expandable Quickshell island for
-launching apps, controlling music, checking system status, and more.
+- **[My portfolio](https://tejveer-portfoilo.vercel.app)** — a home for the things I make.
+- **[Hypothesis](https://hypothises-terminal.vercel.app)** — share and explore ideas across science, technology, AI, history, and more.
+- **[Podium](https://podiumdeck.vercel.app)** — present PowerPoint decks in your browser; your files stay on your device.
+- **[MeshPoint](https://mesh-point.vercel.app)** — a project exploring off-grid mesh communication.
 
-**[Event Horizon Lite](https://github.com/AoIA-Amoeba/Event-Horizon-Lite)** is
-the leaner sibling: a Waybar-first setup for lower-spec machines, without the
-Quickshell island.
+### On the desktop
+
+- **[Event Horizon](https://github.com/AoIA-Amoeba/Event-Horizon)** — my Arch Linux + Hyprland setup, with Waybar and an expandable Quickshell island.
+- **[Event Horizon Lite](https://github.com/AoIA-Amoeba/Event-Horizon-Lite)** — a lighter, Waybar-first edition for lower-spec machines.
+
+### Tools and experiments
+
+- **[Claude Assistant](https://github.com/AoIA-Amoeba/claude-assitant)** — a bring-your-own-key assistant for work and play.
+- **Slide-Way** — a viewer-only PowerPoint presenter with animated playback. Source repo is private.
+- **AI Spell Corrector** — an AI spelling and grammar assistant experiment. Source repo is private.
+- **Pentester Engine** — a compact model experiment for authorized security testing. Source repo is private.
 
 <p align="center">
-  <sub>Built on Arch. Tuned for the everyday.</sub>
+  <sub>Built on Arch. Made for the web. Always a work in progress.</sub>
 </p>
